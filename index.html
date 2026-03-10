@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,7 +22,7 @@
 
     <!-- Banner Section with Image -->
     <section id="home" class="banner">
-        <!-- YAHAN banner image ka sahi path do -->
+        <!-- Add your banner image path here -->
         <img src="bn1.jpg" alt="Luxeholic Banner" class="banner-image">
         <div class="banner-content">
             <h1>Luxeholic India</h1>
@@ -32,52 +32,53 @@
         </div>
     </section>
 
-   <!-- Video Section - FIXED -->
-<section id="video-section" class="video-section">
-    <div class="container">
-        <h2>Hamari Collection Dekhe </h2>
-        
-        <!-- OPTION 1: MP4 Video (Agar file sahi ho) -->
-        <div class="video-wrapper">
-            <video controls poster="thumbnail.jpg" preload="auto" style="width: 100%;">
-                <!--YEH LINE CHECK KARO -->
-                <source src="videom4.mp4" type="video/mp4">
-                
-                <!-- Agar na chale to ye message -->
-                <p>Aapka browser video support nahi karta. 
-                   <a href="videom4.mp4" style="color: white;">Video download kare</a></p>
-            </video>
-        </div>
-        
-        <!-- OPTION 2: YouTube Link (Agar MP4 na chale to ye use karo) 
-        <div class="video-wrapper">
-            <iframe width="100%" height="500" 
-                    src="https://www.youtube.com/embed/abc123xyz" 
-                    frameborder="0" 
-                    allowfullscreen>
-            </iframe>
-        </div>
-        -->
+    <!-- Video Section -->
+    <section id="video-section" class="video-section">
+        <div class="container">
+            <h2>Check Our Collection</h2>
+            
+            <!-- OPTION 1: MP4 Video (If file is correct) -->
+            <div class="video-wrapper">
+                <video controls poster="thumbnail.jpg" preload="auto" style="width: 100%;">
+                    <!-- Check this line -->
+                    <source src="videom4.mp4" type="video/mp4">
+                    
+                    <!-- Fallback message if video doesn't play -->
+                    <p>Your browser does not support the video tag. 
+                       <a href="videom4.mp4" style="color: white;">Download Video</a></p>
+                </video>
+            </div>
+            
+            <!-- OPTION 2: YouTube Link (Use this if MP4 doesn't work) 
+            <div class="video-wrapper">
+                <iframe width="100%" height="500" 
+                        src="https://www.youtube.com/embed/abc123xyz" 
+                        frameborder="0" 
+                        allowfullscreen>
+                </iframe>
+            </div>
+            -->
 
-        <p class="video-description">
-             Is video mein dekhein hamare best-selling products.
-        </p>
-        
-        <!-- Direct Download Link -->
-        <a href="videom4.mp4" class="btn" style="margin-top: 20px; background: #27ae60;" download>
-            📥 Video Download Kare
-        </a>
-    </div>
-</section>
-    <!-- About Section (optional) -->
+            <p class="video-description">
+                Watch this video to see our best-selling products.
+            </p>
+            
+            <!-- Direct Download Link -->
+            <a href="videom4.mp4" class="btn" style="margin-top: 20px; background: #27ae60;" download>
+                📥 Download Video
+            </a>
+        </div>
+    </section>
+    
+    <!-- About Section -->
     <section id="about" class="about-section">
         <div class="container">
             <h2>About Us</h2>
             <div class="about-content">
                 <div class="about-text">
                     <h3>Welcome to Luxeholic India</h3>
-                    <p>Hum specialise karte hain unique anniversary gifts, beautiful home decor, vintage items aur quality toys mein. Har product ko hum care ke saath select karte hain.</p>
-                    <p>Anniversary Gifts | Home Decor | Toys |  Vintage</p>
+                    <p>We specialize in unique anniversary gifts, beautiful home decor, vintage items, and quality toys. Every product is carefully selected with love and care.</p>
+                    <p> Anniversary Gifts | Home Decor | Toys | Vintage</p>
                 </div>
             </div>
         </div>
